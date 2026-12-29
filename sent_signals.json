@@ -5,8 +5,8 @@
    "last_candle_open_ms": 1798502400000
   },
   "4h": {
-   "completed_at": "2026-12-29T02:13:21.951178+00:00",
-   "last_candle_open_ms": 1798502400000
+   "completed_at": "2026-12-29T10:30:16.501970+00:00",
+   "last_candle_open_ms": 1798531200000
   }
  },
  "sent": {
@@ -168,6 +168,9 @@
   },
   "PO3|MEXC|VIRTUAL_USDT|4h|SELL|1797609600000": {
    "sent_at": "2026-12-18T23:22:58.899403+00:00"
+  },
+  "PO3|MEXC|ZRX_USDT|4h|SELL|1798502400000": {
+   "sent_at": "2026-12-29T10:30:13.553815+00:00"
   }
  },
  "version": 2
